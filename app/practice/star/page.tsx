@@ -1,0 +1,2 @@
+import {AppShell} from "@/components/ui";import {StarCoach} from "@/components/star-coach";
+export default function StarPractice(){return <AppShell active="/practice/star"><div><p className="text-xs font-bold uppercase tracking-[.15em] text-caramel">Practice workspace</p><h1 className="mt-2 text-3xl font-black">Behavioral STAR coach</h1><p className="mt-2 text-sm text-mocha">Build a clear, credible story from your own experience.</p><div className="mt-6"><StarCoach/></div></div></AppShell>}
